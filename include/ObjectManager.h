@@ -16,6 +16,7 @@ class ObjectManager {
     ObjectData objects[20]; // Assuming a maximum of 20 objects
     int numObjects;
     ObjectManager();
+    void clearAllObjects();
     int addObject(Object object, String nickname, int positionX, int positionY);
     int removeObject(String nickname);
     int moveObject(String nickname, int newX, int newY);

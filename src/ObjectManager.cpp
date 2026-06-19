@@ -4,6 +4,10 @@ ObjectManager::ObjectManager(){
     numObjects = 0;
 }
 
+void ObjectManager::clearAllObjects() {
+    numObjects = 0;
+}
+
 int ObjectManager::addObject(Object object, String nickname, int positionX=0, int positionY=0) {
     if (numObjects < 20) {
         for (int i = 0; i < numObjects; i++) {
