@@ -13,7 +13,7 @@ int ObjectManager::addObject(Object object, String nickname, int positionX=0, in
         for (int i = 0; i < numObjects; i++) {
             if (this->objects[i].nickname == nickname) {
                 // Object with the same nickname already exists, do not add
-                Serial.println("Error: Object with nickname '" + nickname + "' already exists.");
+                // Serial.println("Error: Object with nickname '" + nickname + "' already exists.");
                 return -1;
             }
         }
