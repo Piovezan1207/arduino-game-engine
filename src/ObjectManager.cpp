@@ -49,7 +49,7 @@ int ObjectManager::removeObject(String nickname) {
 
 int ObjectManager::moveObject(String nickname, int newX, int newY) {
     for (int i = 0; i < numObjects; i++) {
-        Serial.println("Checking object: " + String(this->objects[i].positionX) + ", " + String(this->objects[i].positionY) + " with nickname: " + this->objects[i].nickname);
+        // Serial.println("Checking object: " + String(this->objects[i].positionX) + ", " + String(this->objects[i].positionY) + " with nickname: " + this->objects[i].nickname);
         if (this->objects[i].nickname == nickname) {
             this->objects[i].positionX = newX;
             this->objects[i].positionY = newY;

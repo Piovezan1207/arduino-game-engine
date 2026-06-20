@@ -64,6 +64,7 @@ void loop() {
       objectManager.moveObject("c", 0, i); 
       objectManager.moveObject("d", 3, 10+i); 
       refleshScreen();
+      delay(100);
     }
     break;
 
