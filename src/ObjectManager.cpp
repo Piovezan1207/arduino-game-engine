@@ -9,9 +9,9 @@ void ObjectManager::clearAllObjects() {
 }
 
 int ObjectManager::addObject(Object object, String nickname, int positionX=0, int positionY=0) {
-    if (numObjects < 20) {
+    if (numObjects < 150) {
         for (int i = 0; i < numObjects; i++) {
-            if (this->objects[i].nickname == nickname) {
+            if (this->objects[i].nickname == nickname && nickname != "") {
                 // Object with the same nickname already exists, do not add
                 // Serial.println("Error: Object with nickname '" + nickname + "' already exists.");
                 return -1;
